@@ -1,0 +1,37 @@
+{
+  "planID": "PYTHON-2026-MASTER",
+  "subject": "Python Mastery",
+  "dailyPlan": [
+    {
+      "day": 1,
+      "topics": ["Introduction: Installation, Syntax, Variables, and Data Types"],
+      "hours": 4
+    },
+    {
+      "day": 2,
+      "topics": ["Functions: Definition, Arguments, and Return Values"],
+      "hours": 4
+    },
+    {
+      "day": 3,
+      "topics": ["Loops: For loops, While loops, and Nested loops"],
+      "hours": 4
+    },
+    {
+      "day": 4,
+      "topics": ["Error Handling: Try-Except blocks and Custom Exceptions"],
+      "hours": 4
+    },
+    {
+      "day": 5,
+      "topics": ["File Handling: Reading, Writing, and Working with Context Managers"],
+      "hours": 4
+    },
+    {
+      "day": 6,
+      "topics": ["Integration Project: Building a CLI tool using all topics"],
+      "hours": 4
+    }
+  ],
+  "note": "Since your exam is in 2026, this plan focuses on initial mastery. Use the remaining time for long-term retention through weekly coding practice and building real-world projects."
+}
